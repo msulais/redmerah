@@ -1,0 +1,41 @@
+---
+import { APP_STRING_MANIPULATION } from '@/constants/apps.js'
+
+const title = `${APP_STRING_MANIPULATION.name} • Redmerah`
+const description = APP_STRING_MANIPULATION.description
+---
+
+<!doctype html>
+<html lang="en-US">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content={description} />
+		<title>{title}</title>
+		<script is:inline src="/scripts/root-settings.min.js"></script>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap"
+		/>
+		<link rel="shortcut icon" type="image/ico" href={`/favicon${APP_STRING_MANIPULATION.link}/favicon.ico`} />
+		<link rel="apple-touch-icon" sizes="180x180" href={`/favicon${APP_STRING_MANIPULATION.link}/apple-touch-icon.png`} />
+		<link rel="icon" type="image/png" sizes="32x32" href={`/favicon${APP_STRING_MANIPULATION.link}/favicon-32x32.png`} />
+		<link rel="icon" type="image/png" sizes="16x16" href={`/favicon${APP_STRING_MANIPULATION.link}/favicon-16x16.png`} />
+		<link rel="manifest" href={`/favicon${APP_STRING_MANIPULATION.link}/site.webmanifest`} />
+		<style is:global>
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				margin: 0;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="app"></div>
+		<script src="./_scripts/index.ts"></script>
+	</body>
+</html>

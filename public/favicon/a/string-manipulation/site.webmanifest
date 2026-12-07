@@ -1,0 +1,32 @@
+{
+	"name": "String Manipulation",
+	"short_name": "String Manipulation",
+	"id": "/string-manipulation",
+	"description": "Transform, search, compare, encode, and inspect strings with 25 instant text utilities. Works offline in your browser.",
+	"start_url": "/string-manipulation",
+	"icons": [
+		{
+			"src": "/favicon/a/string-manipulation/favicon-16x16.png",
+			"sizes": "16x16",
+			"type": "image/png"
+		},
+		{
+			"src": "/favicon/a/string-manipulation/favicon-32x32.png",
+			"sizes": "32x32",
+			"type": "image/png"
+		},
+		{
+			"src": "/favicon/a/string-manipulation/android-chrome-192x192.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		},
+		{
+			"src": "/favicon/a/string-manipulation/android-chrome-512x512.png",
+			"sizes": "512x512",
+			"type": "image/png"
+		}
+	],
+	"theme_color": "#00A389",
+	"background_color": "#ffffff",
+	"display": "standalone"
+}

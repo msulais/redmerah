@@ -25,6 +25,7 @@ export const NetworkInformation = '/a/network-information'
 export const Vibrator = '/a/vibrator'
 export const CSSUnitConverter = '/a/css-unit-converter'
 export const ContrastChecker = '/a/contrast-checker'
+export const StringManipulation = '/a/string-manipulation'
 
 // TODO: create these apps
 export const Randomizer = '/a/randomizer'

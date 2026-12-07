@@ -1,0 +1,20 @@
+# AGENTS.md
+
+## Code Style
+
+- Use `@biru/biru-ui` for building new apps; do not replace legacy code.
+- Use TypeScript with `erasableSyntaxOnly` and `verbatimModuleSyntax` (`import type` for types; `as const` objects instead of `enum`).
+- Indent with **tabs**, never spaces.
+- **No semicolons** unless syntactically required.
+- **Always use curly brackets `{ ... }`** for blocks (`if`, `else`, `for`, `while`, `try`, `catch`, `finally`), with `else`, `else if`, `catch`, and `finally` on a new line. Arrow functions are an exception (e.g. `.forEach(v => isTrue && arr.push(v))`).
+- Keep code lines under 100 characters (long strings are an exception).
+- Maximize CSS selectors (attributes, pseudo-classes, combinators, structural selectors) instead of relying only on classes.
+- Order every CSS class name alphabetically.
+- Use `rem` instead of `px` (keep `px` for borders and lines). Base measurements on `0px`, `2px`, `4px`, and multiples of `4px` (`4x`) in `px` before converting to `rem` (`1rem = 16px`).
+- Use standard `aria-*` attributes for accessible states, roles, and properties, and target them in CSS when no native pseudo-class applies.
+
+## Testing & Documentation
+
+- Test and document every change (via markdown docs or code comments).
+- Skip self-explanatory comments. Comment only exported symbols, public methods, or non-obvious internal logic.
+- Keep `AGENTS.md` explanations simple and concise — avoid unnecessary words.

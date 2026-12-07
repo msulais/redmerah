@@ -22,6 +22,15 @@ import logoNetworkInformation from '@/assets/images/apps/network-information.svg
 import logoVibrator from '@/assets/images/apps/vibrator.svg'
 import logoContrastChecker from '@/assets/images/apps/contrast-checker.svg'
 import logoCSSUnitConverter from '@/assets/images/apps/css-unit-converter.svg'
+import logoStringManipulation from '@/assets/images/apps/string-manipulation.svg'
+
+export const APP_STRING_MANIPULATION: AppItem = {
+	logoUrl: logoStringManipulation.src,
+	name: 'String Manipulation',
+	description: 'Transform, search, compare, encode, and inspect strings with 25 instant text utilities. Works offline in your browser.',
+	link: Routes.StringManipulation,
+	color: '#00A389',
+}
 
 export const APP_CSS_UNIT_CONVERTER: AppItem = {
 	logoUrl: logoCSSUnitConverter.src,
@@ -200,6 +209,7 @@ export const APP_DEAD_PIXEL_TEST: AppItem = {
 }
 
 export const APPS: AppItem[] = [
+	APP_STRING_MANIPULATION,
 	APP_CSS_UNIT_CONVERTER,
 	APP_CONTRAST_CHECKER,
 	APP_VIBRATOR,
