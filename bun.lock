@@ -7,7 +7,7 @@
       "dependencies": {
         "@astrojs/check": "^0.9.12",
         "@astrojs/vercel": "11.0.11",
-        "@biru/biru-ui": "npm:@jsr/biru__biru-ui@^1.2.4",
+        "@biru/biru-ui": "npm:@jsr/biru__biru-ui@^1.3.0",
         "@types/js-beautify": "^1.14.3",
         "@types/katex": "^0.16.8",
         "@types/qrcode": "^1.5.6",
@@ -81,7 +81,7 @@
 
     "@babel/types": ["@babel/types@7.29.8", "", { "dependencies": { "@babel/helper-string-parser": "^7.29.7", "@babel/helper-validator-identifier": "^7.29.7" } }, "sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg=="],
 
-    "@biru/biru-ui": ["@jsr/biru__biru-ui@1.2.4", "https://npm.jsr.io/~/11/@jsr/biru__biru-ui/1.2.4.tgz", {}, "sha512-J2xWcESemttS4BArQLxuFTrXvNvfns7ucSL1h7qLeh5FYhOLF7qj10ds8Cx4lG1Vy7QDpuxOiiwNxDnBnK+67w=="],
+    "@biru/biru-ui": ["@jsr/biru__biru-ui@1.3.0", "https://npm.jsr.io/~/11/@jsr/biru__biru-ui/1.3.0.tgz", {}, "sha512-fOUoNuKyb/eTawcmb6F0kXSZF+B+mnUVgfm1hNw03ZSkJFFCxDIJTHoLn6FtpBEZOaRe4EcBQ/qCPsip87NiSw=="],
 
     "@bruits/satteri-darwin-arm64": ["@bruits/satteri-darwin-arm64@0.10.5", "", { "os": "darwin", "cpu": "arm64" }, "sha512-27KTVl4TJkVahMy/ohyA7qd4938G5UNneFUz/PsScYfpIhj0IVAS23mpcJXdPF44sa6nva198lmV/cKIb2YPyA=="],
 
