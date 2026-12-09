@@ -13,7 +13,7 @@
 	"dependencies": {
 		"@astrojs/check": "^0.9.12",
 		"@astrojs/vercel": "11.0.11",
-		"@biru/biru-ui": "npm:@jsr/biru__biru-ui@^1.3.0",
+		"@biru/biru-ui": "npm:@jsr/biru__biru-ui@^1.3.1",
 		"@types/js-beautify": "^1.14.3",
 		"@types/katex": "^0.16.8",
 		"@types/qrcode": "^1.5.6",
